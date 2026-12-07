@@ -170,9 +170,9 @@ jobs:
           make_latest: true
           fail_on_unmatched_files: false
           files: |
-            release-output/CloudPlay-Xbox-v*.apk
-            release-output/CloudPlay-Xbox-v*.apk.sha256
-            release-output/CloudPlay-Pad-v*.apk
-            release-output/CloudPlay-Pad-v*.apk.sha256
+            release-output/Ravno-App-v*.apk
+            release-output/Ravno-App-v*.apk.sha256
+            release-output/Ravno-Pad-v*.apk
+            release-output/Ravno-Pad-v*.apk.sha256
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
